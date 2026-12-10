@@ -124,3 +124,9 @@ body {
   height: 24px;
   background: var(--border);
 }
+
+.more {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
